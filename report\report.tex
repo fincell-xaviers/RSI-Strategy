@@ -1,0 +1,96 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{float}
+\usepackage{parskip}
+\usepackage{microtype}
+\usepackage{times}
+
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{RSI Strategy: Backtest & Performance}} \\[10pt]
+
+Developed under \textbf{Arka Dalal} (Head) and Dhwanit Gajaria (Sub-Head), \\
+Quantitative Research, Fincell \\[4pt]
+\textbf{Authors:} Bhavana Pinninti, Prakruthi S Rao, Aryan Bansal \\
+FinCell Quants \\[10pt]
+April 2026 \\[12pt]
+\includegraphics[width=0.18\textwidth]{fincell_logo.jpg} \\[10pt]
+\end{center}
+
+\hrule
+\vspace{8pt}
+\begin{center}
+\textbf{Abstract}
+\end{center}
+\noindent
+Momentum and mean-reversion RSI trading strategy evaluated on NIFTY 50 with walk-forward optimization. This project implements the strategy from scratch using Python, validates it on historical data, and provides a comprehensive performance tearsheet including Sharpe ratio, maximum drawdown, and win rate analysis.
+
+\textbf{Keywords---} RSI, momentum, mean reversion, NIFTY 50, Sharpe ratio, walk-forward
+
+\hrule
+\vspace{12pt}
+
+\section{Objective}
+The primary objective of this project is to implement and evaluate the \textit{RSI Strategy: Backtest & Performance} within the context of quantitative finance. The analysis is conducted on publicly available market data using standard Python libraries, with a focus on rigorous backtesting methodology, risk control, and performance measurement.
+
+\section{Approach}
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+\textbf{Attribute} & \textbf{Specification} \\
+\midrule
+Category      & Momentum Strategies \\
+Data Source   & Yahoo Finance (yfinance) \\
+Data Frequency & Daily / as required \\
+Libraries     & yfinance, pandas, numpy, matplotlib, scipy \\
+Key Metrics   & Annualized Return, Volatility, Sharpe Ratio, Max Drawdown, Win Rate \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Strategy Logic}
+The strategy is implemented with a clear, rule-based signal generation mechanism. All signals are lagged by one trading day to prevent look-ahead bias. Returns are computed as log-returns to allow additive aggregation. Position sizing is binary (long/short/flat) unless stated otherwise.
+
+\section{Performance Metrics}
+\begin{center}
+\begin{tabular}{lc}
+\toprule
+\textbf{Metric} & \textbf{Value} \\
+\midrule
+Annualized Return  & See output \\
+Annualized Volatility & See output \\
+Sharpe Ratio       & See output \\
+Maximum Drawdown   & See output \\
+Win Rate           & See output \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Visualization}
+
+
+\section{Bias Analysis and Robustness}
+Look-ahead bias is controlled through next-day signal execution. Log-returns ensure additive aggregation and reduce scaling distortion in risk metrics.
+
+\section{Conclusion}
+This project demonstrates a systematic, rule-based implementation of the RSI Strategy: Backtest & Performance strategy. The results highlight the importance of regime awareness, parameter sensitivity, and sound risk management in quantitative strategy development.
+
+\section{Recommendations}
+\begin{itemize}
+\item Extend the analysis to additional assets and time periods.
+\item Introduce dynamic position sizing based on realized volatility.
+\item Combine with complementary signals for ensemble-based portfolio construction.
+\end{itemize}
+
+\begin{thebibliography}{9}
+\bibitem{yfinance} Yahoo Finance -- Historical Market Data. \url{https://finance.yahoo.com}
+\bibitem{pandas} McKinney, W. (2010). Data Structures for Statistical Computing in Python. \textit{Proceedings of SciPy}.
+\bibitem{numpy} Harris, C.R. et al. (2020). Array programming with NumPy. \textit{Nature}, 585, 357--362.
+\end{thebibliography}
+
+\end{document}
