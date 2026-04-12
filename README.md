@@ -49,6 +49,10 @@ Or open `notebook.ipynb` in Jupyter / Google Colab.
 
 ## Outputs
 
+![rsi cumulative](outputs/rsi_cumulative.png)
+
+![rsi drawdown](outputs/rsi_drawdown.png)
+
 
 ## Keywords
 
